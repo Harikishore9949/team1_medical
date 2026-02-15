@@ -1,0 +1,9 @@
+
+{
+  "name": "MedSync Pro",
+  "description": "A comprehensive healthcare coordination platform for patients, doctors, and pharmacists, featuring JWT-based authentication, prescription management, and inventory tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
